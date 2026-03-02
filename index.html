@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Responsive 3D Calculator</title>
+</head>
+<body>
+    <div class="calculator-body">
+        <input type="text" id="searchbox" readonly placeholder="0">
+        
+        <div class="buttons-grid">
+            <button class="btn btn-func" onclick="Deleteinput()">AC</button>
+            <button class="btn btn-func" onclick="Calculator('+/-')">+/-</button>
+            <button class="btn btn-func" onclick="Calculator('%')">%</button>
+            <button class="btn btn-op" onclick="Calculator('/')">/</button>
+
+            <button class="btn" onclick="Calculator('7')">7</button>
+            <button class="btn" onclick="Calculator('8')">8</button>
+            <button class="btn" onclick="Calculator('9')">9</button>
+            <button class="btn btn-op" onclick="Calculator('*')">×</button>
+
+            <button class="btn" onclick="Calculator('4')">4</button>
+            <button class="btn" onclick="Calculator('5')">5</button>
+            <button class="btn" onclick="Calculator('6')">6</button>
+            <button class="btn btn-op" onclick="Calculator('-')">-</button>
+
+            <button class="btn" onclick="Calculator('1')">1</button>
+            <button class="btn" onclick="Calculator('2')">2</button>
+            <button class="btn" onclick="Calculator('3')">3</button>
+            <button class="btn btn-op" onclick="Calculator('+')">+</button>
+
+            <button class="btn" onclick="Calculator('0')">0</button>
+            <button class="btn" onclick="Calculator('.')">.</button>
+            <button class="btn btn-eq" onclick="Answer()">=</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

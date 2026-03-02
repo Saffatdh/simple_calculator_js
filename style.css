@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #2c3640;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 1. Responsive Container */
+.calculator-body {
+    background-color: #3d4855;
+    width: 100%;
+    max-width: 400px; /* Limits size on desktop */
+    padding: 25px;
+    border-radius: 30px;
+    box-shadow: 20px 20px 60px #1e252c, -20px -20px 60px #5c6b7e;
+}
+
+/* 2. Responsive Screen */
+#searchbox {
+    width: 100%;
+    height: 80px;
+    background-color: #1e252c;
+    border: none;
+    border-radius: 15px;
+    color: #4cd137;
+    font-size: 2.5rem;
+    text-align: right;
+    padding: 20px;
+    margin-bottom: 25px;
+    box-shadow: inset 8px 8px 16px #12171b, inset -4px -4px 12px #2a333d;
+}
+
+/* 3. Grid Layout */
+.buttons-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 equal columns */
+    gap: 15px; /* Space between buttons */
+}
+
+.btn {
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Keeps buttons perfectly square */
+    background-color: #4b5969;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 6px 6px 12px #242b33, -4px -4px 12px #66798f;
+    transition: all 0.15s ease;
+}
+
+.btn:active {
+    box-shadow: inset 4px 4px 8px #242b33, inset -2px -2px 8px #66798f;
+    transform: scale(0.95);
+}
+
+/* Styling Specific Button Types */
+.btn-func { background-color: #a2b1b5; color: #2c3640; }
+.btn-op { background: linear-gradient(145deg, #ff9f43, #ff5e62); }
+
+/* The wide Equals button */
+.btn-eq {
+    grid-column: span 2; /* Spans 2 columns */
+    aspect-ratio: auto; /* Allow it to be rectangular */
+    background: linear-gradient(145deg, #ff9f43, #ff5e62);
+}
+
+/* 4. Mobile Adjustments */
+@media (max-width: 480px) {
+    .calculator-body {
+        padding: 15px;
+        border-radius: 20px;
+    }
+    .buttons-grid {
+        gap: 10px;
+    }
+    #searchbox {
+        font-size: 1.8rem;
+        height: 60px;
+    }
+    .btn {
+        border-radius: 10px;
+        font-size: 1rem;
+    }
+}
